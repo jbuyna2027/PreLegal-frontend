@@ -1,0 +1,234 @@
+.page {
+  min-height: 100vh;
+  background: #f5f5f0;
+}
+
+.header {
+  background: #1a1a2e;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #a0a0b0;
+}
+
+.layout {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+/* ── Form Panel ── */
+
+.formPanel {
+  width: 300px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 2rem;
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.formPanel h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  color: #1a1a2e;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form fieldset {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 0.875rem;
+}
+
+.form legend {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #666;
+  padding: 0 0.25rem;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.8rem;
+  color: #444;
+  margin-top: 0.75rem;
+}
+
+.form label:first-of-type {
+  margin-top: 0.25rem;
+}
+
+.form input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.875rem;
+  color: #1a1a2e;
+  background: #fafafa;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #1a1a2e;
+  background: white;
+}
+
+.printBtn {
+  display: block;
+  width: 100%;
+  margin-top: 1.25rem;
+  padding: 0.7rem;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.printBtn:hover {
+  background: #2d2d50;
+}
+
+/* ── Document ── */
+
+.documentWrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.document {
+  background: white;
+  padding: 3rem 4rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  line-height: 1.8;
+  color: #111;
+}
+
+.document h1 {
+  text-align: center;
+  font-size: 13pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 2rem;
+}
+
+.document h2 {
+  font-size: 12pt;
+  font-weight: bold;
+  margin: 1.5rem 0 0.4rem;
+}
+
+.document p {
+  margin-bottom: 0.75rem;
+  text-align: justify;
+}
+
+.document ol {
+  margin: 0.25rem 0 0.75rem 2rem;
+}
+
+.document li {
+  margin-bottom: 0.25rem;
+}
+
+.witnessClause {
+  margin-top: 2rem !important;
+}
+
+.signatures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.signatureBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.signatureBlock p {
+  margin-bottom: 0 !important;
+  font-size: 11pt;
+}
+
+.signatureLine {
+  border-bottom: 1px solid #333;
+  margin: 1.5rem 0 0.2rem;
+}
+
+.disclaimer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #ddd;
+  font-size: 9pt;
+  color: #777;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ── Print ── */
+
+@media print {
+  .page {
+    background: white;
+  }
+
+  .header {
+    display: none;
+  }
+
+  .layout {
+    padding: 0;
+    display: block;
+  }
+
+  .formPanel {
+    display: none;
+  }
+
+  .documentWrap {
+    width: 100%;
+  }
+
+  .document {
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0.5in 1in;
+  }
+}
